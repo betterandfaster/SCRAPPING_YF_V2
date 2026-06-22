@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import yfinance; print\\('yfinance', yfinance.__version__\\)\")",
+      "Bash(pip show *)",
+      "Bash(ls venv *)",
+      "Bash(ls .venv)",
+      "Bash(cat requirements.txt)",
+      "PowerShell(python -c \"import yfinance; print\\('yfinance', yfinance.__version__\\)\"; python -c \"import sys; print\\(sys.executable\\)\")",
+      "PowerShell(python -m pip install yfinance pandas --quiet 2>&1 | Select-Object -Last 5)",
+      "PowerShell(python -c \"import yfinance as yf; print\\('ver', yf.__version__\\)\")",
+      "PowerShell(python -W ignore _diag.py)",
+      "PowerShell(python -W ignore _diag.py 2>$null)",
+      "PowerShell(python _diag.py 2>$null)",
+      "PowerShell(python _scan.py 2>$null)",
+      "PowerShell(python _scan2.py 2>$null)",
+      "PowerShell(python _verify.py 2>$null)",
+      "PowerShell(python -W ignore _perf.py 2>$null)",
+      "PowerShell(python -W ignore _check.py 2>$null)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(python main.py)",
+      "PowerShell(pip install *)",
+      "Bash(python main.py)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
